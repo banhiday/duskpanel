@@ -1,9 +1,7 @@
 <RCC>
     <qresource prefix="/">
         <file alias="Main.qml">Main.qml</file>
-        <file>hu</file>
         <file alias="duskpanel.svg">../share/duskpanel.svg</file>
         <file alias="i18n/en.json">i18n/en.json</file>
-        <file alias="i18n/hu.json">i18n/hu.json</file>
     </qresource>
 </RCC>

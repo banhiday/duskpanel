@@ -52,8 +52,12 @@ cmake --install build --prefix "$HOME/.local"
 "$HOME/.local/bin/duskpanel"
 ```
 
-Ensure ~/.local/bin is on the launcher PATH. The app follows the Omarchy theme
-and language, supports English and Hungarian, and accepts --hu to force Hungarian.
+Ensure `~/.local/bin` is on the launcher PATH. Dusk Panel follows the Omarchy
+theme. The app and its quick menu use English.
+
+When upgrading, replace the previous quick menu directory with a fresh copy
+to avoid keeping old translation files. Reinstall the desktop entry and reopen
+Dusk Panel to use the updated launcher.
 
 ## Optional Omarchy integration
 

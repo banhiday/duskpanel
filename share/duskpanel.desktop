@@ -1,9 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Dusk Panel
-Name[hu]=Dusk Panel
 Comment=Adjust brightness, dimming and color temperature
-Comment[hu]=Fényerő, sötétítés és színhőmérséklet
 Exec=duskpanel
 Icon=duskpanel
 Terminal=false

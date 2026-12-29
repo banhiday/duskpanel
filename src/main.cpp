@@ -2,7 +2,6 @@
 #include <QLockFile>
 #include <QLocalServer>
 #include <QLocalSocket>
-#include <QFileInfo>
 #include <QStandardPaths>
 
 #include <QGuiApplication>
@@ -60,11 +59,7 @@ int main(int argc, char *argv[]) {
 
     QQuickStyle::setStyle("Material");
 
-    // Installed before anything is translated, and every qsTr() binding is
-    // re-evaluated when the Omarchy language changes.
-    const auto language = QStandardPaths::writableLocation(QStandardPaths::AppConfigLocation) + "/language";
-    Translator translator(app.arguments().contains("--hu") ? ":/hu" :
-                          !demo && QFileInfo::exists(language) ? language : QString());
+    Translator translator;
     app.installTranslator(&translator);
 
     Theme theme;
