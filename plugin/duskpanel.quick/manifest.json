@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "duskpanel.quick",
+  "name": "Dusk Panel",
+  "version": "0.2.0",
+  "author": "Dusk Panel contributors",
+  "description": "Open the display controller and preview profiles",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Dusk Panel", "description": "Preview display profiles", "category": "Tools", "allowMultiple": false, "defaultSection": "right" }
+}
